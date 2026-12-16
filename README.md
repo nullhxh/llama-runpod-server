@@ -10,7 +10,7 @@ Each tag has the settings for one model built in, from `models/<tag>.env`. The m
 |---|---|---|
 | `qwen4` | Huihui Qwen4-35B-A3B abliterated, UD-Q5_K_XL, vision | 48 GB |
 
-To add a model, create `models/<tag>.env` and add `<tag>` to the matrix in `.github/workflows/build.yml`. There is no `latest` tag.
+To add a model, create `models/<tag>.env` and add `<tag>` to the matrix in `.github/workflows/build.yml`. There is no `latest` tag. After a successful build on `main`, older images are deleted, with their commit tags.
 
 ## RunPod template
 
